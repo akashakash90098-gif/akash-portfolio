@@ -1,0 +1,1500 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0A192F" />
+    <title>Akash V | Web Developer &amp; AI/ML Engineer Aspirant</title>
+    <meta name="description" content="Portfolio of Akash V, Web Developer at IndiaFloats / Z6 IT Technologies and AI/ML Engineer Aspirant based in Chennai, Tamil Nadu, India." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- Critical Preloader Styles (Renders immediately on 1st frame) -->
+    <style>
+      html, body {
+        background-color: #0A192F;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+      .preloader-overlay {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        background-color: #0A192F;
+        background-image: radial-gradient(circle at 50% 48%, rgba(6, 182, 212, 0.09) 0%, rgba(10, 25, 47, 0.96) 55%, #0A192F 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 99999;
+        overflow: hidden;
+        user-select: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- =====================================================================
+         1. CINEMATIC PRELOADER INTRO
+         ===================================================================== -->
+    <aside class="preloader-overlay preloader-active" id="initial-preloader" aria-label="Loading Akash V Portfolio" role="status">
+      <div class="preloader-ambient-glow" aria-hidden="true"></div>
+      <div class="preloader-content">
+        <h1 class="preloader-name">
+          <span class="preloader-first-name">
+            <span class="preloader-char" style="--char-index: 0">A</span>
+            <span class="preloader-char" style="--char-index: 1">k</span>
+            <span class="preloader-char" style="--char-index: 2">a</span>
+            <span class="preloader-char" style="--char-index: 3">s</span>
+            <span class="preloader-char" style="--char-index: 4">h</span>
+          </span>
+          <span class="preloader-char-space">&nbsp;</span>
+          <span class="preloader-char preloader-char-accent" style="--char-index: 5">V</span>
+        </h1>
+
+        <div class="preloader-line" aria-hidden="true"></div>
+
+        <p class="preloader-subtitle">
+          Software Engineer
+          <span class="preloader-sep">|</span>
+          Web Developer
+          <span class="preloader-sep">|</span>
+          AI/ML Enthusiast
+        </p>
+
+        <div class="preloader-loader-container">
+          <div class="preloader-progress-track" role="progressbar" aria-valuenow="12" aria-valuemin="0" aria-valuemax="100">
+            <div class="preloader-progress-bar" id="preloader-bar" style="width: 12%"></div>
+          </div>
+          <div class="preloader-status">
+            <div class="preloader-status-left">
+              <span class="preloader-pulse-dot"></span>
+              <span class="preloader-status-text" id="preloader-status">INITIALIZING</span>
+            </div>
+            <span class="preloader-percentage" id="preloader-pct">12%</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- =====================================================================
+         MAIN PORTFOLIO APPLICATION WRAPPER
+         ===================================================================== -->
+    <div id="app-wrapper" class="portfolio-app portfolio-hidden">
+      <!-- Fixed Navigation Bar -->
+      <header class="navbar">
+        <div class="container nav-container">
+          <!-- Brand Logo -->
+          <a href="#home" class="nav-brand" aria-label="Portfolio Home">
+            <div class="nav-brand-logo-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <span>Portfolio<span class="cyan-accent">.</span></span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav aria-label="Desktop Navigation">
+            <ul class="nav-links-desktop">
+              <li><a href="#home" class="nav-link active">Home</a></li>
+              <li><a href="#about" class="nav-link">About</a></li>
+              <li><a href="#services" class="nav-link">Services</a></li>
+              <li><a href="#skills" class="nav-link">Skills</a></li>
+              <li><a href="#tech-universe" class="nav-link">Tech Universe</a></li>
+              <li><a href="#projects" class="nav-link">Projects</a></li>
+              <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+          </nav>
+
+          <!-- Mobile Hamburger Toggle Button -->
+          <button class="nav-hamburger" aria-label="Toggle Navigation Menu" aria-expanded="false">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div class="mobile-menu-overlay" aria-hidden="true">
+          <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#services" class="mobile-nav-link">Services</a></li>
+            <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+            <li><a href="#tech-universe" class="mobile-nav-link">Tech Universe</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <main>
+        <!-- ===================================================================
+             HERO SECTION
+             =================================================================== -->
+        <section id="home" class="hero-section bg-main-section">
+          <!-- 3D AI Universe Neural Constellation Scene -->
+          <div id="ai-universe-wrapper" class="ai-universe-scene-wrapper" aria-hidden="true">
+            <canvas id="ai-universe-canvas" class="ai-universe-canvas"></canvas>
+            <div class="ai-universe-radial-mask"></div>
+          </div>
+
+          <!-- Ambient Background Glows -->
+          <div class="hero-bg-glow-1" aria-hidden="true"></div>
+          <div class="hero-bg-glow-2" aria-hidden="true"></div>
+
+          <div class="container hero-grid">
+            <!-- Left Side: Circular Profile Photo with Dual Neon Glow -->
+            <div class="hero-photo-wrapper">
+              <div class="hero-photo-frame profile-ring">
+                <div class="hero-photo-inner">
+                  <img
+                    src="projects/profile-img.png"
+                    alt="Akash V"
+                    class="hero-photo-img"
+                    loading="eager"
+                    onerror="this.src='profile-img.png'"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side: Introduction & Typewriter Title -->
+            <div class="hero-content">
+              <div class="hero-greeting">
+                <span>HELLO, I'M</span>
+              </div>
+
+              <h1 class="hero-name">Akash V</h1>
+
+              <div class="hero-title-cycler" aria-live="polite">
+                <span id="typewriter-text"></span>
+                <span class="typewriter-cursor" aria-hidden="true"></span>
+              </div>
+
+              <p class="hero-intro">
+                I build responsive websites and practical digital experiences while exploring Artificial Intelligence and Machine Learning. My goal is to combine modern web development with intelligent technologies to solve real-world problems.
+              </p>
+
+              <!-- Quick Context Badges -->
+              <div class="hero-pills">
+                <div class="hero-pill">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="6" rx="2"></rect>
+                    <path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                  <span>Web Developer at IndiaFloats / Z6 IT Technologies pvt.ltd</span>
+                </div>
+                <div class="hero-pill">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Chennai, Tamil Nadu, India</span>
+                </div>
+              </div>
+
+              <!-- Action Buttons -->
+              <div class="hero-actions">
+                <button id="hero-btn-explore" class="btn btn-primary">
+                  <span>Explore My Work</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </button>
+
+                <button id="hero-btn-contact" class="btn btn-secondary">
+                  <span>Contact Me</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             ABOUT SECTION
+             =================================================================== -->
+        <section id="about" class="section-wrapper bg-alt-section">
+          <div class="container">
+            <div class="section-header">
+              <h2 class="section-title">
+                About <span class="cyan-accent">Me</span>
+              </h2>
+              <p class="section-subtitle">Web Developer &amp; AI/ML Enthusiast</p>
+            </div>
+
+            <div class="about-grid">
+              <!-- Left Column: Visual Highlight Card -->
+              <div class="about-card-visual">
+                <h3 class="about-subtitle" style="margin-bottom: 1rem;">
+                  Academic &amp; Professional Highlights
+                </h3>
+                <p class="about-paragraph" style="font-size: 0.94rem;">
+                  Focused on combining production frontend standards with applied machine learning fundamentals to build reliable, high-performance web solutions.
+                </p>
+
+                <div class="about-highlights-grid">
+                  <div class="about-stat-box">
+                    <div class="about-stat-label">Current Role</div>
+                    <div class="about-stat-val">Web Developer at IndiaFloats / Z6 IT Technologies</div>
+                  </div>
+
+                  <div class="about-stat-box">
+                    <div class="about-stat-label">Specialization</div>
+                    <div class="about-stat-val">B.Tech, CSE — AI &amp; Machine Learning</div>
+                  </div>
+
+                  <div class="about-stat-box">
+                    <div class="about-stat-label">Training Academy</div>
+                    <div class="about-stat-val">NxtWave CCBP 4.0 Academy</div>
+                  </div>
+
+                  <div class="about-stat-box">
+                    <div class="about-stat-label">Location</div>
+                    <div class="about-stat-val">Chennai, Tamil Nadu, India</div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Right Column: Detailed Bio -->
+              <div class="about-content-text">
+                <h3 class="about-subtitle">Web Developer &amp; AI/ML Enthusiast</h3>
+
+                <p class="about-paragraph">
+                  I am an enthusiastic Web Developer currently working at IndiaFloats / Z6 IT Technologies, where I contribute to live website development projects, craft responsive user interfaces, and optimize web performance.
+                </p>
+                <p class="about-paragraph">
+                  Parallel to my web development work, I am pursuing my B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning, augmented by rigorous practical training at NxtWave CCBP 4.0 Academy.
+                </p>
+                <p class="about-paragraph">
+                  My passion lies in bridging the gap between dynamic, modern web design and intelligent technologies. I continuously strengthen my foundations in Python, JavaScript, React.js, and backend development with the ultimate aspiration to develop intelligent, real-world web applications.
+                </p>
+
+                <div class="about-actions">
+                  <a
+                    id="download-resume-btn"
+                    href="Akash_V_Resume.pdf"
+                    download="Akash_V_Resume.pdf"
+                    class="btn btn-primary"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="7 10 12 15 17 10"></polyline>
+                      <line x1="12" x2="12" y1="15" y2="3"></line>
+                    </svg>
+                    <span>Download Resume</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             SERVICES SECTION
+             =================================================================== -->
+        <section id="services" class="section-wrapper bg-main-section">
+          <div class="container">
+            <div class="section-header">
+              <h2 class="section-title">
+                My <span class="cyan-accent">Services</span>
+              </h2>
+              <p class="section-subtitle">
+                Tailored digital solutions focused on responsiveness, modern user experience, and forward-looking AI integrations.
+              </p>
+            </div>
+
+            <div class="services-grid">
+              <!-- Service 1: Web Development -->
+              <div class="service-card">
+                <div class="service-icon-box">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                    <path d="M2 12h20"></path>
+                  </svg>
+                </div>
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-desc">
+                  Building responsive, functional websites with clean layouts, structured semantic HTML, and modern web technologies tailored for business impact.
+                </p>
+                <ul class="service-features-list">
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Responsive Cross-Device Layouts</span>
+                  </li>
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Performance &amp; SEO Optimization</span>
+                  </li>
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Semantic &amp; Accessible Code</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Service 2: Frontend Development -->
+              <div class="service-card">
+                <div class="service-icon-box">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m18 16 4-4-4-4"></path>
+                    <path d="m6 8-4 4 4 4"></path>
+                    <path d="m14.5 4-5 16"></path>
+                  </svg>
+                </div>
+                <h3 class="service-title">Frontend Development</h3>
+                <p class="service-desc">
+                  Creating interactive user interfaces with HTML, CSS, JavaScript, Bootstrap, and modern web frameworks as I elevate my frontend engineering skills.
+                </p>
+                <ul class="service-features-list">
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Component-Driven Architecture</span>
+                  </li>
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Interactive UI Micro-Animations</span>
+                  </li>
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Clean CSS &amp; Modern State Management</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Service 3: AI-Powered Web Applications -->
+              <div class="service-card">
+                <div class="service-icon-box">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                    <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                    <path d="M15 2v2"></path>
+                    <path d="M15 20v2"></path>
+                    <path d="M2 15h2"></path>
+                    <path d="M2 9h2"></path>
+                    <path d="M20 15h2"></path>
+                    <path d="M20 9h2"></path>
+                    <path d="M9 2v2"></path>
+                    <path d="M9 20v2"></path>
+                  </svg>
+                </div>
+                <h3 class="service-title">AI-Powered Web Applications</h3>
+                <p class="service-desc">
+                  Exploring ways to integrate Artificial Intelligence and machine learning capabilities into useful, intuitive web experiences and intelligent tools.
+                </p>
+                <ul class="service-features-list">
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>AI API &amp; Model Integrations</span>
+                  </li>
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Intelligent Chatbots &amp; Vision Tools</span>
+                  </li>
+                  <li class="service-feature-item">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span>Python-Powered Backend Logic</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             SKILLS SECTION
+             =================================================================== -->
+        <section id="skills" class="section-wrapper bg-alt-section">
+          <div class="container">
+            <div class="section-header">
+              <h2 class="section-title">
+                My <span class="cyan-accent">Skills</span>
+              </h2>
+              <p class="section-subtitle">
+                A comprehensive overview of my technical toolset and professional capabilities. All proficiency values are customizable.
+              </p>
+            </div>
+
+            <div class="skills-columns-grid">
+              <!-- LEFT COLUMN: Technical Skills (Horizontal Progress Bars) -->
+              <div class="skills-column">
+                <div class="skills-column-header">
+                  <h3 class="skills-column-title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                      <polyline points="16 18 22 12 16 6"></polyline>
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    <span>Technical Skills</span>
+                  </h3>
+                  <p class="skills-column-desc">
+                    Core web technologies, frameworks, and programming tools
+                  </p>
+                </div>
+
+                <div class="tech-skills-list">
+                  <!-- HTML -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">HTML <span class="skill-bar-cat">Frontend</span></span>
+                      <span class="skill-bar-pct">92%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="92" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- CSS -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">CSS <span class="skill-bar-cat">Frontend</span></span>
+                      <span class="skill-bar-pct">88%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="88" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- Bootstrap -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">Bootstrap <span class="skill-bar-cat">Framework</span></span>
+                      <span class="skill-bar-pct">85%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="85" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- JavaScript -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">JavaScript <span class="skill-bar-cat">Programming</span></span>
+                      <span class="skill-bar-pct">82%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="82" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- React.js -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">React.js <span class="skill-bar-cat">Frontend</span></span>
+                      <span class="skill-bar-pct">78%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="78" role="progressbar" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- Python -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">Python <span class="skill-bar-cat">Language / AI</span></span>
+                      <span class="skill-bar-pct">80%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="80" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- SQL -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">SQL <span class="skill-bar-cat">Database</span></span>
+                      <span class="skill-bar-pct">75%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- PHP -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">PHP <span class="skill-bar-cat">Backend</span></span>
+                      <span class="skill-bar-pct">72%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="72" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+
+                  <!-- Git and GitHub -->
+                  <div class="skill-bar-item">
+                    <div class="skill-bar-top">
+                      <span class="skill-bar-name">Git and GitHub <span class="skill-bar-cat">Tools</span></span>
+                      <span class="skill-bar-pct">82%</span>
+                    </div>
+                    <div class="skill-progress-track">
+                      <div class="skill-progress-fill" data-level="82" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- RIGHT COLUMN: Professional Skills (2x2 Circular Progress Meters) -->
+              <div class="skills-column">
+                <div class="skills-column-header">
+                  <h3 class="skills-column-title">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                      <circle cx="9" cy="7" r="4"></circle>
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                    </svg>
+                    <span>Professional Skills</span>
+                  </h3>
+                  <p class="skills-column-desc">
+                    Essential interpersonal and collaborative strengths
+                  </p>
+                </div>
+
+                <div class="prof-skills-grid">
+                  <!-- Creativity -->
+                  <div class="circular-skill-card">
+                    <div class="circle-svg-wrapper">
+                      <svg class="circle-svg" viewBox="0 0 100 100">
+                        <circle class="circle-bg" cx="50" cy="50" r="42" stroke-width="8" fill="transparent"></circle>
+                        <circle class="circle-progress" cx="50" cy="50" r="42" stroke-width="8" fill="transparent" data-level="90"></circle>
+                      </svg>
+                      <div class="circle-percentage-text">90%</div>
+                    </div>
+                    <h4 class="circular-skill-label">Creativity</h4>
+                    <p class="circular-skill-desc">Innovative thinking &amp; clean UI aesthetic design</p>
+                  </div>
+
+                  <!-- Communication -->
+                  <div class="circular-skill-card">
+                    <div class="circle-svg-wrapper">
+                      <svg class="circle-svg" viewBox="0 0 100 100">
+                        <circle class="circle-bg" cx="50" cy="50" r="42" stroke-width="8" fill="transparent"></circle>
+                        <circle class="circle-progress" cx="50" cy="50" r="42" stroke-width="8" fill="transparent" data-level="85"></circle>
+                      </svg>
+                      <div class="circle-percentage-text">85%</div>
+                    </div>
+                    <h4 class="circular-skill-label">Communication</h4>
+                    <p class="circular-skill-desc">Effective cross-functional team collaboration</p>
+                  </div>
+
+                  <!-- Problem Solving -->
+                  <div class="circular-skill-card">
+                    <div class="circle-svg-wrapper">
+                      <svg class="circle-svg" viewBox="0 0 100 100">
+                        <circle class="circle-bg" cx="50" cy="50" r="42" stroke-width="8" fill="transparent"></circle>
+                        <circle class="circle-progress" cx="50" cy="50" r="42" stroke-width="8" fill="transparent" data-level="88"></circle>
+                      </svg>
+                      <div class="circle-percentage-text">88%</div>
+                    </div>
+                    <h4 class="circular-skill-label">Problem Solving</h4>
+                    <p class="circular-skill-desc">Analytical logic, debugging &amp; clean code</p>
+                  </div>
+
+                  <!-- Teamwork -->
+                  <div class="circular-skill-card">
+                    <div class="circle-svg-wrapper">
+                      <svg class="circle-svg" viewBox="0 0 100 100">
+                        <circle class="circle-bg" cx="50" cy="50" r="42" stroke-width="8" fill="transparent"></circle>
+                        <circle class="circle-progress" cx="50" cy="50" r="42" stroke-width="8" fill="transparent" data-level="86"></circle>
+                      </svg>
+                      <div class="circle-percentage-text">86%</div>
+                    </div>
+                    <h4 class="circular-skill-label">Teamwork</h4>
+                    <p class="circular-skill-desc">Collaborative mindset in live development sprints</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             MY TECH UNIVERSE SECTION (INTERACTIVE 3D SOLAR CONSTELLATION)
+             =================================================================== -->
+        <section id="tech-universe" class="section-wrapper bg-alt-section tech-universe-section" aria-label="My Tech Universe">
+          <div class="container">
+            <div class="section-header">
+              <div class="section-badge-glow">
+                <span class="badge-dot"></span>
+                <span>INTERACTIVE 3D MODEL</span>
+              </div>
+              <h2 class="section-title">
+                My <span class="cyan-accent">Tech Universe</span>
+              </h2>
+              <p class="section-subtitle">
+                An interactive orbital constellation showcasing my core technologies, developmental proficiencies, and AI/ML learning journey. Click any technology planet to explore deep technical insights.
+              </p>
+
+              <!-- Universe Control Bar: Filters & Actions -->
+              <div class="universe-toolbar">
+                <div class="universe-filter-pills" role="tablist" aria-label="Filter technology systems">
+                  <button role="tab" aria-selected="true" class="univ-filter-btn active" data-filter="all">All Systems (9)</button>
+                  <button role="tab" aria-selected="false" class="univ-filter-btn" data-filter="ai">AI &amp; Data Science (4)</button>
+                  <button role="tab" aria-selected="false" class="univ-filter-btn" data-filter="web">Web &amp; Frontend (3)</button>
+                  <button role="tab" aria-selected="false" class="univ-filter-btn" data-filter="core">Core &amp; Systems (2)</button>
+                </div>
+
+                <div class="universe-action-btns">
+                  <button id="univ-reset-btn" class="univ-ctrl-btn" title="Reset Universe View" aria-label="Reset Universe View">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                      <polyline points="3 3 3 8 8 8"></polyline>
+                    </svg>
+                    <span>Reset View</span>
+                  </button>
+                  <button id="univ-pause-btn" class="univ-ctrl-btn" title="Pause or Resume Orbits" aria-label="Pause or Resume Orbits">
+                    <svg id="univ-pause-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect x="6" y="4" width="4" height="16"></rect>
+                      <rect x="14" y="4" width="4" height="16"></rect>
+                    </svg>
+                    <span id="univ-pause-text">Pause</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Universe Interactive Stage -->
+            <div class="universe-stage-wrapper">
+              <div class="universe-canvas-container" id="universe-canvas-container">
+                <canvas id="tech-universe-canvas" class="universe-canvas" aria-label="Interactive Tech Universe Solar Simulation"></canvas>
+
+                <!-- Ambient Lighting Glows -->
+                <div class="universe-ambient-glow glow-cyan" aria-hidden="true"></div>
+                <div class="universe-ambient-glow glow-purple" aria-hidden="true"></div>
+
+                <!-- Live HUD Tooltip -->
+                <div id="universe-hud-tooltip" class="universe-hud-tooltip" aria-hidden="true">
+                  <div class="hud-planet-name" id="hud-name">Python</div>
+                  <div class="hud-planet-category" id="hud-category">AI &amp; Data Science</div>
+                  <div class="hud-planet-action">Click to inspect planet &rarr;</div>
+                </div>
+
+                <!-- Canvas Fallback for No-JS or Canvas disabled -->
+                <noscript>
+                  <div class="universe-fallback-notice">
+                    <p>JavaScript is required to render the interactive orbital universe. You can still inspect all technologies via the quick selector below.</p>
+                  </div>
+                </noscript>
+              </div>
+
+              <!-- Interactive Planet Detail Drawer / Panel -->
+              <aside id="universe-detail-panel" class="universe-detail-panel" aria-label="Technology details" aria-hidden="true">
+                <div class="panel-header">
+                  <div class="panel-badge-group">
+                    <span id="panel-category" class="panel-category-pill">AI &amp; Data Science</span>
+                    <span id="panel-status-pill" class="panel-status-pill status-core">
+                      <span class="status-pulse-dot"></span>
+                      <span id="panel-status-text">Core Focus</span>
+                    </span>
+                  </div>
+                  <button id="panel-close-btn" class="panel-close-btn" aria-label="Close details panel">&times;</button>
+                </div>
+
+                <div class="panel-body">
+                  <div class="panel-title-wrapper">
+                    <div id="panel-planet-icon" class="panel-planet-icon">Py</div>
+                    <div class="panel-title-meta">
+                      <h3 id="panel-tech-name" class="panel-tech-name">Python</h3>
+                      <span id="panel-orbit-level" class="panel-orbit-level">Orbit III &bull; Computational Core</span>
+                    </div>
+                  </div>
+
+                  <p id="panel-description" class="panel-description">
+                    Versatile high-level programming language powering my algorithmic foundations, machine learning experimentation, computer vision scripts, and automated data pipelines.
+                  </p>
+
+                  <div class="panel-section">
+                    <h4 class="panel-section-title">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                      Relevant Skills &amp; Proficiencies
+                    </h4>
+                    <div id="panel-skills-list" class="panel-chips-list">
+                      <!-- Rendered dynamically -->
+                    </div>
+                  </div>
+
+                  <div class="panel-section">
+                    <h4 class="panel-section-title">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                      Applied Projects &amp; Explorations
+                    </h4>
+                    <div id="panel-projects-list" class="panel-projects-list">
+                      <!-- Rendered dynamically -->
+                    </div>
+                  </div>
+                </div>
+
+                <div class="panel-footer">
+                  <button id="panel-prev-btn" class="panel-nav-btn" aria-label="Previous Technology Planet">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    <span>Prev</span>
+                  </button>
+                  <span id="panel-counter" class="panel-counter">1 / 9</span>
+                  <button id="panel-next-btn" class="panel-nav-btn" aria-label="Next Technology Planet">
+                    <span>Next</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                  </button>
+                </div>
+              </aside>
+            </div>
+
+            <!-- Quick-Access Planet Selector Strip (Touch / Keyboard / Mobile) -->
+            <div class="universe-quick-strip" aria-label="Direct technology selectors">
+              <div class="quick-strip-label">Quick Orbit Selector:</div>
+              <div class="quick-strip-pills" id="universe-quick-pills" role="toolbar" aria-label="Select planet">
+                <!-- Dynamically populated buttons for all 9 planets -->
+              </div>
+            </div>
+
+            <!-- Accessible Technology Summary Grid (Keyboard Accessibility & Graceful Fallback) -->
+            <div class="universe-accessible-summary" id="universe-accessible-list" aria-label="Technology planet overview">
+              <!-- Keyboard focusable cards fallback -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             PROJECTS SECTION
+             =================================================================== -->
+        <section id="projects" class="section-wrapper bg-main-section">
+          <div class="container">
+            <div class="section-header">
+              <h2 class="section-title">
+                Latest <span class="cyan-accent">Projects</span>
+              </h2>
+              <p class="section-subtitle">
+                A showcase of client websites, full-stack implementations, and emerging AI/ML explorations.
+              </p>
+
+              <!-- Interactive Category Filter Pills -->
+              <div class="project-filter-pills" role="tablist" aria-label="Project categories">
+                <button role="tab" aria-selected="true" class="project-filter-btn active" data-filter="all">All Projects</button>
+                <button role="tab" aria-selected="false" class="project-filter-btn" data-filter="live">Live Client Sites</button>
+                <button role="tab" aria-selected="false" class="project-filter-btn" data-filter="webapps">Web Applications</button>
+                <button role="tab" aria-selected="false" class="project-filter-btn" data-filter="ai">AI &amp; Prototypes</button>
+              </div>
+            </div>
+
+            <!-- Carousel Slider with Left & Right Floating Buttons -->
+            <div class="projects-carousel-wrapper">
+              <!-- Left Arrow Button -->
+              <button id="projects-nav-left" class="projects-nav-btn projects-nav-left" aria-label="Previous Projects" title="Previous Projects (Scroll Left)">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="projects-nav-icon">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg>
+              </button>
+
+              <!-- Horizontal Slider Track -->
+              <div id="projects-track" class="projects-slider-track">
+                <!-- Project: Lab Testing & Home Sample Collection Booking System -->
+                <article class="project-card" data-id="lab-testing-booking" data-category="webapps live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/lab-testing.png" alt="Lab Testing &amp; Home Sample Collection Booking System" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-category-label">Healthcare Web Application</div>
+                    <h3 class="project-title">Lab Testing &amp; Home Sample Collection Booking System</h3>
+                    <p class="project-desc">A web-based healthcare platform that allows patients to book laboratory tests and home sample collection services. It includes patient booking, admin management, staff workflow, report uploads and downloads, payment and collection status tracking, and multilingual support.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">PHP</span>
+                      <span class="project-tag">MySQL</span>
+                      <span class="project-tag">HTML</span>
+                      <span class="project-tag">CSS</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">XAMPP</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://lab.z6ittechnologies.com/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-highlight" aria-label="Live Demo for Lab Testing & Home Sample Collection Booking System">
+                        <span>Live Demo</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg>
+                      </a>
+                      <button type="button" class="project-details-btn" aria-label="View Details for Lab Testing & Home Sample Collection Booking System">
+                        <span>View Details</span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project: AgriSmart AI -->
+                <article class="project-card" data-id="agrismart-ai" data-category="ai live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/agrismart-ai.png" alt="AgriSmart AI" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <div class="project-category-label">AI-Powered Agriculture Web Application</div>
+                    <h3 class="project-title">AgriSmart AI</h3>
+                    <p class="project-desc">An agriculture-focused web application designed to help farmers access smart farming information and make better farming decisions using AI-powered features.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">React</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">Vite</span>
+                      <span class="project-tag">REST API</span>
+                      <span class="project-tag">AI / ML</span>
+                      <span class="project-tag">Vercel</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://agrismart-ai-delta.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-highlight" aria-label="Live Demo for AgriSmart AI">
+                        <span>Live Demo</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg>
+                      </a>
+                      <button type="button" class="project-details-btn" aria-label="View Details for AgriSmart AI">
+                        <span>View Details</span>
+                      </button>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project: Akash Daily Routine -->
+                <article class="project-card" data-id="akash-daily-routine" data-category="webapps live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/daily-routine.jpg" alt="Akash Daily Routine" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">Akash Daily Routine</h3>
+                    <p class="project-desc">A personal daily routine website designed to organize daily activities, manage time, and maintain a structured schedule.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">HTML5</span>
+                      <span class="project-tag">CSS3</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">Productivity</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://akashdailyroutine-v.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-highlight" aria-label="Live Demo for Akash Daily Routine">
+                        <span>Live Demo</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project: SkillBridge — Student Career Navigator -->
+                <article class="project-card" data-id="skillbridge" data-category="webapps live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/skillbridge.jpg" alt="SkillBridge — Student Career Navigator" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">SkillBridge — Student Career Navigator</h3>
+                    <p class="project-desc">A student-focused career guidance platform designed to help students explore career goals, identify important skills, follow learning roadmaps, and track their coding and project progress.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">HTML5</span>
+                      <span class="project-tag">CSS3</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">Career Guidance</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://skillsbridge-peach.vercel.app/#coding" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-highlight" aria-label="Live Demo for SkillBridge — Student Career Navigator">
+                        <span>Live Demo</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project: AgriMind AI — Smart Agriculture -->
+                <article class="project-card" data-id="agrimind-ai" data-category="ai live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/agrimind-ai.jpg" alt="AgriMind AI — Smart Agriculture" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">AgriMind AI — Smart Agriculture</h3>
+                    <p class="project-desc">An agriculture-focused web platform designed to support farmers with useful farming information and digital tools for smarter agricultural planning.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">AI Tools</span>
+                      <span class="project-tag">Smart Farming</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">UI Design</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://agrimind-ai-nu.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-highlight" aria-label="Live Demo for AgriMind AI — Smart Agriculture">
+                        <span>Live Demo</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project: Modern Restaurant Website -->
+                <article class="project-card" data-id="modern-restaurant" data-category="webapps live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/restaurant.jpg" alt="Modern Restaurant Website" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">Modern Restaurant Website</h3>
+                    <p class="project-desc">A modern restaurant website showcasing restaurant information, menu items, and an attractive browsing experience with a responsive interface.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">HTML5</span>
+                      <span class="project-tag">CSS3</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">Responsive UI</span>
+                    </div>
+                    <div class="project-footer">
+                      <a href="https://restaurant-123-henna.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn project-link-highlight" aria-label="Live Demo for Modern Restaurant Website">
+                        <span>Live Demo</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M15 3h6v6"></path>
+                          <path d="M10 14 21 3"></path>
+                          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project: Tulips Hospitals -->
+                <article class="project-card" data-id="tulip-hospitals" data-category="live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/tulip-hospitals.jpg" alt="Tulips Hospitals" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-live">● Live Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">Tulips Hospitals</h3>
+                    <p class="project-desc">A live healthcare hospital website project involving website page design, responsive structural layouts, and polished medical service content presentation.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">HTML5</span>
+                      <span class="project-tag">CSS3</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">Responsive Web Design</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project 2: Dental Care Website -->
+                <article class="project-card" data-id="dental-care-website" data-category="live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/dental-care.jpg" alt="Dental Care Website" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-regular">Healthcare Client Project</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">Dental Care Website</h3>
+                    <p class="project-desc">A dedicated dental care website project involving the structural design and responsive frontend development of an interactive dental workshop registration page.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">HTML5</span>
+                      <span class="project-tag">CSS3</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">Bootstrap</span>
+                    </div>
+                    <div class="project-footer">
+                      <span class="project-tag" style="color: var(--text-muted)">Client Internal / Concept</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project 3: Monaa Medcenter -->
+                <article class="project-card" data-id="monaa-medcenter" data-category="live">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/monaa-medcenter.jpg" alt="Monaa Medcenter" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-regular">Hospital Web Platform</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">Monaa Medcenter</h3>
+                    <p class="project-desc">A modern hospital web project focused on specialty service-page presentation, smooth visual micro-animations, and structured technical SEO improvements.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">Web Design</span>
+                      <span class="project-tag">CSS Animations</span>
+                      <span class="project-tag">SEO Optimization</span>
+                      <span class="project-tag">JavaScript</span>
+                    </div>
+                    <div class="project-footer">
+                      <span class="project-tag" style="color: var(--text-muted)">Client Internal / Concept</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project 4: Function Hall Booking System -->
+                <article class="project-card" data-id="function-hall-booking" data-category="webapps">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/function-hall.jpg" alt="Function Hall Booking System" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-regular">Full-Stack Web Application</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">Function Hall Booking System</h3>
+                    <p class="project-desc">A comprehensive web-based venue booking system created to manage banquet halls, date-availability tracking, customer reservations, and event records.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">HTML5</span>
+                      <span class="project-tag">CSS3</span>
+                      <span class="project-tag">JavaScript</span>
+                      <span class="project-tag">PHP</span>
+                      <span class="project-tag">MySQL</span>
+                      <span class="project-tag">XAMPP</span>
+                    </div>
+                    <div class="project-footer">
+                      <span class="project-tag" style="color: var(--text-muted)">Client Internal / Concept</span>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Project 5: AI Vision Chatbot -->
+                <article class="project-card" data-id="ai-vision-chatbot" data-category="ai">
+                  <div class="project-image-box" title="Click to view project details">
+                    <img src="projects/ai-vision.jpg" alt="AI Vision Chatbot" class="project-img" loading="lazy" />
+                    <div class="project-overlay">
+                      <span class="project-badge badge-experimental">★ Experimental / Prototype</span>
+                    </div>
+                  </div>
+                  <div class="project-body">
+                    <h3 class="project-title">AI Vision Chatbot</h3>
+                    <p class="project-desc">An experimental machine learning exploration integrating computer vision analysis with interactive conversational AI to understand and process visual inputs.</p>
+                    <div class="project-tags">
+                      <span class="project-tag">Python</span>
+                      <span class="project-tag">Machine Learning</span>
+                      <span class="project-tag">Computer Vision</span>
+                      <span class="project-tag">React.js</span>
+                    </div>
+                    <div class="project-footer">
+                      <span class="project-tag" style="color: var(--text-muted)">Research Prototype</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Right Arrow Button -->
+              <button id="projects-nav-right" class="projects-nav-btn projects-nav-right" aria-label="Next Projects" title="Next Projects (Scroll Right)">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="projects-nav-icon">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Bottom Interactive Controls Bar -->
+            <div class="projects-controls-bar">
+              <button id="projects-pill-left" class="projects-nav-pill-btn projects-pill-left" aria-label="Previous project">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="projects-pill-icon">
+                  <path d="m15 18-6-6 6-6"></path>
+                </svg>
+                <span>Prev</span>
+              </button>
+
+              <div id="projects-dots" class="projects-pagination-dots" aria-label="Project slide navigation"></div>
+
+              <button id="projects-pill-right" class="projects-nav-pill-btn projects-pill-right" aria-label="Next project">
+                <span>Next</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="projects-pill-icon">
+                  <path d="m9 18 6-6-6-6"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================================================================
+             CONTACT SECTION
+             =================================================================== -->
+        <section id="contact" class="section-wrapper bg-alt-section">
+          <div class="container">
+            <div class="section-header">
+              <h2 class="section-title">
+                Contact <span class="cyan-accent">Me</span>
+              </h2>
+              <p class="section-subtitle">
+                Have a project in mind, career opportunity, or want to collaborate? Feel free to reach out anytime.
+              </p>
+            </div>
+
+            <div class="contact-grid">
+              <!-- LEFT COLUMN: Invitation & Direct Links -->
+              <div class="contact-info-col">
+                <div>
+                  <h3 class="contact-col-title">
+                    Let's Work <span class="cyan-accent">Together</span>
+                  </h3>
+                  <p class="contact-col-desc">
+                    I am currently open to exciting web development opportunities, frontend roles, and collaborative AI/ML projects. Let's discuss how we can build something impactful together.
+                  </p>
+                </div>
+
+                <div class="contact-methods-list">
+                  <!-- Direct Email Card with One-Click Copy -->
+                  <div class="contact-method-card">
+                    <a href="mailto:akashakash90098@gmail.com" class="contact-method-link" aria-label="Send direct email">
+                      <div class="contact-icon-bubble">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                        </svg>
+                      </div>
+                      <div>
+                        <div class="contact-method-label">Direct Email</div>
+                        <div class="contact-method-value">akashakash90098@gmail.com</div>
+                      </div>
+                    </a>
+                    <button id="copy-email-btn" class="contact-copy-btn" title="Copy email to clipboard" aria-label="Copy email address">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                        <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+                      </svg>
+                      <span id="copy-email-label">Copy</span>
+                    </button>
+                  </div>
+
+                  <!-- Location Card -->
+                  <div class="contact-method-card">
+                    <div class="contact-method-content">
+                      <div class="contact-icon-bubble">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                          <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                      </div>
+                      <div>
+                        <div class="contact-method-label">Current Location</div>
+                        <div class="contact-method-value">Chennai, Tamil Nadu, India</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Social Media Circular Buttons -->
+                <div>
+                  <h4 style="font-size: 0.95rem; color: var(--text-secondary); margin-bottom: 0.8rem;">
+                    Connect On Social Networks
+                  </h4>
+                  <div class="social-icons-row">
+                    <!-- LinkedIn -->
+                    <a href="https://www.linkedin.com/in/smartakashcode/" target="_blank" rel="noopener noreferrer" class="social-icon-circle" aria-label="LinkedIn Profile" title="LinkedIn: Akash V">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                      </svg>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/akashakash90098-gif" target="_blank" rel="noopener noreferrer" class="social-icon-circle" aria-label="GitHub Profile" title="GitHub: akashakash90098-gif">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                      </svg>
+                    </a>
+
+                    <!-- Phone Dialer -->
+                    <a id="contact-phone-link" href="tel:+917893302764" class="social-icon-circle" aria-label="Call +91 7893302764" title="Call: +91 7893302764 (opens phone dialer keypad)">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                      </svg>
+                    </a>
+
+                    <!-- WhatsApp -->
+                    <a href="https://wa.me/917893302764" target="_blank" rel="noopener noreferrer" class="social-icon-circle" aria-label="Chat on WhatsApp" title="WhatsApp: +91 7893302764">
+                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"></path>
+                        <path d="M9 10a0.5 0.5 0 0 0 1 0v-1a0.5 0.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a0.5 0.5 0 0 0 0-1h-1a0.5 0.5 0 0 0 0 1"></path>
+                      </svg>
+                    </a>
+                  </div>
+
+                  <div id="phone-copied-notice" style="display: none; margin-top: 0.75rem; font-size: 0.82rem; color: var(--neon-cyan); align-items: center; gap: 0.4rem;">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                    <span>Opening phone dialer (+91 7893302764) • Copied to clipboard!</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- RIGHT COLUMN: Contact Form -->
+              <div class="contact-form-col">
+                <h3 class="contact-col-title" style="font-size: 1.6rem; margin-bottom: 1.25rem;">
+                  Send a <span class="cyan-accent">Message</span>
+                </h3>
+
+                <form id="contact-form" class="contact-form" novalidate>
+                  <div class="form-group">
+                    <label for="form-name" class="form-label">Your Name *</label>
+                    <input id="form-name" type="text" name="name" required placeholder="e.g. Alex Morgan" class="form-control" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="form-email" class="form-label">Your Email *</label>
+                    <input id="form-email" type="email" name="email" required placeholder="e.g. alex@example.com" class="form-control" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="form-subject" class="form-label">Subject</label>
+                    <input id="form-subject" type="text" name="subject" placeholder="e.g. Project Inquiry / Job Opportunity" class="form-control" />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="form-message" class="form-label">Your Message *</label>
+                    <textarea id="form-message" name="message" required rows="5" placeholder="Hello Akash, I'd like to talk about..." class="form-control"></textarea>
+                  </div>
+
+                  <div id="form-status-msg" class="form-status-msg" role="status"></div>
+
+                  <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m22 2-7 20-4-9-9-4Z"></path>
+                      <path d="M22 2 11 13"></path>
+                    </svg>
+                    <span>Send Message</span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- ===================================================================
+           FOOTER
+           =================================================================== -->
+      <footer class="footer">
+        <div class="container footer-container">
+          <div class="footer-copy">
+            Designed &amp; Built by <strong>Akash V</strong> • &copy; <span id="footer-year">2026</span>. All rights reserved.
+          </div>
+
+          <button id="back-to-top" class="footer-back-to-top" aria-label="Scroll back to top of page" title="Back to Top">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m5 12 7-7 7 7"></path>
+              <path d="M12 19V5"></path>
+            </svg>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <!-- =====================================================================
+         INTERACTIVE PROJECT DETAILS & AI SIMULATOR MODAL
+         ===================================================================== -->
+    <div id="project-modal" class="project-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="project-modal-card" onclick="event.stopPropagation()">
+        <!-- Modal Header -->
+        <div class="project-modal-header">
+          <div class="project-modal-header-info">
+            <span id="modal-badge" class="project-badge badge-regular"></span>
+            <h2 id="modal-title" class="project-modal-title"></h2>
+          </div>
+          <button id="modal-close-btn" class="project-modal-close" aria-label="Close project modal">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18"></path>
+              <path d="m6 6 12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="project-modal-body">
+          <!-- Main Visual -->
+          <div class="project-modal-image-wrapper">
+            <img id="modal-img" src="" alt="" class="project-modal-img" />
+          </div>
+
+          <!-- Description / Overview -->
+          <div class="project-modal-section">
+            <h3 class="project-modal-section-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+                <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path>
+                <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path>
+              </svg>
+              <span>Project Overview</span>
+            </h3>
+            <p id="modal-desc" class="project-modal-text"></p>
+          </div>
+
+          <!-- Key Features (Shown when available) -->
+          <div id="modal-features-section" class="project-modal-section" style="display: none;">
+            <h3 class="project-modal-section-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+              <span>Key Features</span>
+            </h3>
+            <ul id="modal-features-list" class="project-modal-features"></ul>
+          </div>
+
+          <!-- Key Contributions -->
+          <div id="modal-contrib-section" class="project-modal-section">
+            <h3 class="project-modal-section-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+              <span>Key Contributions</span>
+            </h3>
+            <p id="modal-contrib" class="project-modal-text"></p>
+          </div>
+
+          <!-- Architecture & Implementation -->
+          <div id="modal-arch-section" class="project-modal-section">
+            <h3 class="project-modal-section-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                <path d="M15 2v2"></path>
+                <path d="M15 20v2"></path>
+                <path d="M2 15h2"></path>
+                <path d="M2 9h2"></path>
+                <path d="M20 15h2"></path>
+                <path d="M20 9h2"></path>
+                <path d="M9 2v2"></path>
+                <path d="M9 20v2"></path>
+              </svg>
+              <span>Architecture &amp; Implementation</span>
+            </h3>
+            <p id="modal-arch" class="project-modal-text"></p>
+          </div>
+
+          <!-- Interactive AI Simulator (Shown only for AI Vision Chatbot) -->
+          <div id="modal-ai-sim" class="project-modal-section ai-sim-box" style="display: none;">
+            <div class="ai-sim-header">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cyan-accent">
+                <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+              </svg>
+              <span class="ai-sim-title">Interactive AI Vision Inference Simulator</span>
+            </div>
+            <p class="ai-sim-desc">
+              Select a test scenario to inspect simulated computer vision extraction and inference:
+            </p>
+
+            <div class="ai-sim-tabs">
+              <button class="ai-sim-tab active" data-sample="0">UI Component Inspection</button>
+              <button class="ai-sim-tab" data-sample="1">Medical Report Document</button>
+              <button class="ai-sim-tab" data-sample="2">Venue Floor Plan Analysis</button>
+            </div>
+
+            <div class="ai-sim-results">
+              <div class="ai-sim-row">
+                <span class="ai-sim-key">Detected Features:</span>
+                <span id="ai-sim-detected" class="ai-sim-val">Navbar, Hero Carousel, Primary CTA Buttons</span>
+              </div>
+              <div class="ai-sim-row">
+                <span class="ai-sim-key">Model Confidence:</span>
+                <span id="ai-sim-confidence" class="ai-sim-val cyan-accent">98.4%</span>
+              </div>
+              <div class="ai-sim-row">
+                <span class="ai-sim-key">Multimodal Summary:</span>
+                <span id="ai-sim-summary" class="ai-sim-val">Detected 4 semantic web layout modules with responsive breakpoint compliance.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Technologies Used -->
+          <div class="project-modal-section">
+            <h3 class="project-modal-section-title">Technologies</h3>
+            <div id="modal-tags" class="project-tags"></div>
+          </div>
+        </div>
+
+        <!-- Modal Footer -->
+        <div class="project-modal-footer">
+          <a id="modal-live-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="display: none;">
+            <span>Visit Live Website</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 3h6v6"></path>
+              <path d="M10 14 21 3"></path>
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            </svg>
+          </a>
+
+          <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="display: none;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+              <path d="M9 18c-4.51 2-5-2-7-2"></path>
+            </svg>
+            <span>View Repository</span>
+          </a>
+
+          <button id="modal-footer-close" class="btn btn-secondary" style="margin-left: auto;">
+            <span>Close</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pure Vanilla JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
